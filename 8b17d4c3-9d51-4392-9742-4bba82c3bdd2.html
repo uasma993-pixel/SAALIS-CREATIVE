@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <base target="_self">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saalis Creative - Professional Editing & Development Services</title>
+    <meta name="description" content="Saalis Creative offers professional editing, design, and development services. Transform your projects with creative solutions.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#6366f1",
+                        secondary: "#8b5cf6",
+                        accent: "#06b6d4",
+                        dark: "#1e293b",
+                        light: "#f8fafc"
+                    },
+                    fontFamily: {
+                        'sans': ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 0.8s ease-in-out',
+                        'slide-up': 'slideUp 0.6s ease-out',
+                        'float': 'float 3s ease-in-out infinite'
+                    },
+                    keyframes: {
+                        fadeIn: {
+                            '0%': { opacity: '0' },
+                            '100%': { opacity: '1' }
+                        },
+                        slideUp: {
+                            '0%': { transform: 'translateY(20px)', opacity: '0' },
+                            '100%': { transform: 'translateY(0)', opacity: '1' }
+                        },
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-10px)' }
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 50%, #06b6d4 100%);
+        }
+        
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+    </style>
+</head>
+<body class="font-sans bg-light text-dark min-h-screen">
+    <!-- Navigation -->
+    <header class="fixed w-full z-50 glass-effect">
+        <nav class="container mx-auto px-6 py-4">
+            <div class="flex justify-between items-center">
+                <a href="#" class="text-2xl font-bold text-primary" onclick="event.preventDefault(); scrollToSection('home')">Saalis Creative</a>
+                
+                <div class="hidden md:flex space-x-8">
+                    <a href="#about" class="text-dark hover:text-primary transition-colors duration-300" onclick="event.preventDefault(); scrollToSection('about')">About</a>
+                    <a href="#projects" class="text-dark hover:text-primary transition-colors duration-300" onclick="event.preventDefault(); scrollToSection('projects')">Projects</a>
+                    <a href="#catalog" class="text-dark hover:text-primary transition-colors duration-300" onclick="event.preventDefault(); scrollToSection('catalog')">Catalog</a>
+                    <a href="#contact" class="text-dark hover:text-primary transition-colors duration-300" onclick="event.preventDefault(); scrollToSection('contact')">Contact</a>
+                </div>
+                
+                <button class="md:hidden text-dark">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Home / Intro Section -->
+    <section id="home" class="min-h-screen flex items-center justify-center gradient-bg text-white pt-16">
+        <div class="container mx-auto px-6 text-center animate-fade-in">
+            <div class="max-w-3xl mx-auto">
+                <h1 class="text-5xl md:text-6xl font-bold mb-6 animate-slide-up">
+                    Creative Editing &<br>
+                    <span class="text-accent">Development</span>
+                </h1>
+                <p class="text-xl md:text-2xl mb-8 opacity-90 animate-slide-up" style="animation-delay: 0.2s">
+                    Transforming your vision into exceptional digital experiences
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center animate-slide-up" style="animation-delay: 0.4s">
+                    <button class="bg-white text-primary px-8 py-3 rounded-full font-semibold hover:bg-opacity-90 transition-all duration-300 transform hover:scale-105" onclick="scrollToSection('projects')">
+                        Start Your Project
+                    </button>
+                    <button class="border-2 border-white text-white px-8 py-3 rounded-full font-semibold hover:bg-white hover:bg-opacity-10 transition-all duration-300" onclick="scrollToSection('catalog')">
+                        View Services
+                    </button>
+                </div>
+            </div>
+            
+            <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce">
+                <button onclick="scrollToSection('about')" class="text-white">
+                    <i class="fas fa-chevron-down text-2xl"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="text-4xl font-bold text-center mb-16 text-dark">About Saalis Creative</h2>
+                
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div class="animate-slide-up">
+                        <div class="bg-gradient-to-br from-primary to-secondary p-1 rounded-2xl inline-block">
+                            <img 
+                                src="https://picsum.photos/400/500?random=1" 
+                                alt="Saalis Creative - Professional Editor and Developer" 
+                                class="rounded-2xl w-full h-auto"
+                                loading="lazy"
+                            />
+                        </div>
+                    </div>
+                    
+                    <div class="animate-slide-up" style="animation-delay: 0.2s">
+                        <h3 class="text-2xl font-semibold mb-6 text-primary">Creative Vision Meets Technical Excellence</h3>
+                        <p class="text-lg text-gray-600 mb-6">
+                            I'm a passionate editor and developer dedicated to helping clients bring their creative projects to life. 
+                            With expertise in both creative editing and modern web development, I offer comprehensive solutions 
+                            that bridge the gap between vision and execution.
+                        </p>
+                        
+                        <div class="space-y-4">
+                            <div class="flex items-center space-x-3">
+                                <div class="w-3 h-3 bg-accent rounded-full"></div>
+                                <span class="text-dark font-medium">Professional Video & Photo Editing</span>
+                            </div>
+                            <div class="flex items-center space-x-3">
+                                <div class="w-3 h-3 bg-secondary rounded-full"></div>
+                                <span class="text-dark font-medium">Modern Web Development</span>
+                            </div>
+                            <div class="flex items-center space-x-3">
+                                <div class="w-3 h-3 bg-primary rounded-full"></div>
+                                <span class="text-dark font-medium">Creative Design Solutions</span>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-8 grid grid-cols-3 gap-4 text-center">
+                            <div>
+                                <div class="text-2xl font-bold text-primary">50+</div>
+                                <div class="text-sm text-gray-500">Projects Completed</div>
+                            </div>
+                            <div>
+                                <div class="text-2xl font-bold text-secondary">3+</div>
+                                <div class="text-sm text-gray-500">Years Experience</div>
+                            </div>
+                            <div>
+                                <div class="text-2xl font-bold text-accent">100%</div>
+                                <div class="text-sm text-gray-500">Client Satisfaction</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 bg-light">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-16 text-dark">Start Your Project</h2>
+            
+            <div class="max-w-2xl mx-auto bg-white rounded-2xl shadow-lg p-8 animate-slide-up">
+                <form id="projectForm" class="space-y-6">
+                    <div>
+                        <label for="projectName" class="block text-sm font-medium text-gray-700 mb-2">Project Name</label>
+                        <input 
+                            type="text" 
+                            id="projectName" 
+                            class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent transition-all duration-300"
+                            placeholder="Enter your project name"
+                            required
+                        >
+                    </div>
+                    
+                    <div>
+                        <label for="projectType" class="block text-sm font-medium text-gray-700 mb-2">Project Type</label>
+                        <select 
+                            id="projectType" 
+                            class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent transition-all duration-300"
+                            required
+                        >
+                            <option value="">Select project type</option>
+                            <option value="video-editing">Video Editing</option>
+                            <option value="photo-editing">Photo Editing</option>
+                            <option value="web-development">Web Development</option>
+                            <option value="design">Design</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    
+                    <div>
+                        <label for="projectDescription" class="block text-sm font-medium text-gray-700 mb-2">Project Description</label>
+                        <textarea 
+                            id="projectDescription" 
+                            rows="5" 
+                            class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent transition-all duration-300"
+                            placeholder="Describe your project in detail..."
+                            required
+                        ></textarea>
+                    </div>
+                    
+                    <div>
+                        <label for="projectFiles" class="block text-sm font-medium text-gray-700 mb-2">Upload Files (Optional)</label>
+                        <div class="border-2 border-dashed border-gray-300 rounded-lg p-6 text-center transition-all duration-300 hover:border-primary">
+                            <i class="fas fa-cloud-upload-alt text-3xl text-gray-400 mb-3"></i>
+                            <p class="text-gray-500">Drag & drop files here or click to browse</p>
+                            <input type="file" id="projectFiles" class="hidden" multiple>
+                        </div>
+                    </div>
+                    
+                    <button type="submit" class="w-full bg-primary text-white py-3 rounded-lg font-semibold hover:bg-primary/90 transition-all duration-300 transform hover:scale-105">
+                        Submit Project Details
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Catalog Section -->
+    <section id="catalog" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-16 text-dark">Services & Pricing</h2>
+            
+            <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+                <!-- Basic Plan -->
+                <div class="bg-light rounded-2xl p-8 text-center border-2 border-transparent hover:border-primary transition-all duration-300 transform hover:-translate-y-2 animate-slide-up">
+                    <div class="text-3xl font-bold text-primary mb-4">Basic</div>
+                <div class="text-5xl font-bold text-dark mb-6">$299</div>
+                <ul class="space-y-4 mb-8">
+                    <li class="flex items-center">
+                        <i class="fas fa-check text-accent mr-3"></i>
+                        <span>Video Editing (up to 5 min)</span>
+                    </li>
+                    <li class="flex items-center">
+                        <i class="fas fa-check text-accent mr-3"></i>
+                        <span>Photo Editing (up to 10 images)</span>
+                    </li>
+                    <li class="flex items-center">
+                        <i class="fas fa-check text-accent mr-3"></i>
+                        <span>Basic Color Correction</span>
+                    </li>
+                    <li class="flex items-center text-gray-400">
+                        <i class="fas fa-times text-gray-400 mr-3"></i>
+                        <span>Advanced Effects</span>
+                    </li>
+                    <li class="flex items-center text-gray-400">
+                        <i class="fas fa-times text-gray-400 mr-3"></i>
+                        <span>3D Animation</span>
+                    </li>
+                </ul>
+                <button class="w-full bg-primary text-white py-3 rounded-lg font-semibold hover:bg-primary/90 transition-all duration-300" onclick="selectPlan('basic')">
+                    Select Plan
+                </button>
+            </div>
+            
+            <!-- Professional Plan -->
+            <div class="bg-gradient-to-br from-primary to-secondary rounded-2xl p-8 text-center text-white transform scale-105 animate-float">
+                <div class="text-3xl font-bold mb-4">Professional</div>
+                <div class="text-5xl font-bold mb-6">$599</div>
+                <div class="bg-white/20 rounded-full px-4 py-1 inline-block mb-6">
+                Most Popular
+            </div>
+            <ul class="space-y-4 mb-8">
+                <li class="flex items-center">
+                    <i class="fas fa-check text-white mr-3"></i>
+                    <span>Video Editing (up to 15 min)</span>
+                </li>
+                <li class="flex items-center">
+                    <i class="fas fa-check text-white mr-3"></i>
+                    <span>Photo Editing (up to 25 images)</span>
+                </li>
+                <li class="flex items-center">
+                    <i class="fas fa-check text-white mr-3"></i>
+                    <span>Advanced Color Grading</span>
+                </li>
+                <li class="flex items-center">
+                    <i class="fas fa-check text-white mr-3"></i>
+                    <span>Motion Graphics</span>
+                </li>
+                <li class="flex items-center text-white/80">
+                    <i class="fas fa-times text-white/80 mr-3"></i>
+                    <span>3D Animation</span>
+                </li>
+            </ul>
+            <button class="w-full bg-white text-primary py-3 rounded-lg font-semibold hover:bg-opacity-90 transition-all duration-300" onclick="selectPlan('professional')">
+                    Select Plan
+                </button>
+            </div>
+            
+            <!-- Premium Plan -->
+            <div class="bg-light rounded-2xl p-8 text-center border-2 border-transparent hover:border-secondary transition-all duration-300 transform hover:-translate-y-2 animate-slide-up" style="animation-delay: 0.4s">
+                <div class="text-3xl font-bold text-secondary mb-4">Premium</div>
+                <div class="text-5xl font-bold text-dark mb-6">$999</div>
+                <ul class="space-y-4 mb-8">
+                    <li class="flex items-center">
+                        <i class="fas fa-check text-accent mr-3"></i>
+                        <span>Unlimited Video Editing</span>
+                    </li>
+                    <li class="flex items-center">
+                        <i class="fas fa-check text-accent mr-3"></i>
+                        <span>Unlimited Photo Editing</span>
+                    </li>
+                    <li class="flex items-center">
+                        <i class="fas fa-check text-accent mr-3"></i>
+                        <span>Cinematic Color Grading</span>
+                    </li>
+                    <li class="flex items-center">
+                        <i class="fas fa-check text-accent mr-3"></i>
+                        <span>3D Animation & VFX</span>
+                    </li>
+                    <li class="flex items-center">
+                        <i class="fas fa-check text-accent mr-3"></i>
+                        <span>Custom Web Development</span>
+                    </li>
+                </ul>
+                <button class="w-full bg-secondary text-white py-3 rounded-lg font-semibold hover:bg-secondary/90 transition-all duration-300" onclick="selectPlan('premium')">
+                    Select Plan
+                </button>
+            </div>
+        </div>
+        
+        <!-- Portfolio Samples -->
+        <div class="mt-20">
+            <h3 class="text-3xl font-bold text-center mb-12 text-dark">Portfolio Samples</h3>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-6xl mx-auto">
+                <div class="group relative overflow-hidden rounded-2xl animate-slide-up">
+                    <img 
+                        src="https://picsum.photos/400/300?random=2" 
+                        alt="Video Editing Sample - Corporate Brand Video" 
+                        class="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-500"
+                        loading="lazy"
+                    />
+                    <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-40 transition-all duration-300">
+                        <div class="absolute bottom-4 left-4 text-white">
+                            <h4 class="font-semibold">Corporate Brand Video</h4>
+                            <p class="text-sm opacity-0 group-hover:opacity-100 transition-opacity duration-300">Professional video editing with brand consistency</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="group relative overflow-hidden rounded-2xl animate-slide-up" style="animation-delay: 0.2s">
+                    <img 
+                        src="https://picsum.photos/400/300?random=3" 
+                        alt="Web Development Sample - E-commerce Platform" 
+                        class="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-500"
+                        loading="lazy"
+                    />
+                    <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-40 transition-all duration-300">
+                        <div class="absolute bottom-4 left-4 text-white">
+                            <h4 class="font-semibold">E-commerce Platform</h4>
+                            <p class="text-sm opacity-0 group-hover:opacity-100 transition-opacity duration-300">Modern responsive web application</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="group relative overflow-hidden rounded-2xl animate-slide-up" style="animation-delay: 0.4s">
+                    <img 
+                        src="https://picsum.photos/400/300?random=4" 
+                        alt="Design Sample - Brand Identity Package" 
+                        class="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-500"
+                        loading="lazy"
+                    />
+                    <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-40 transition-all duration-300">
+                        <div class="absolute bottom-4 left-4 text-white">
+                            <h4 class="font-semibold">Brand Identity Package</h4>
+                            <p class="text-sm opacity-0 group-hover:opacity-100 transition-opacity duration-300">Complete visual identity system</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 gradient-bg text-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-16">Get In Touch</h2>
+            
+            <div class="grid md:grid-cols-2 gap-12 max-w-6xl mx-auto">
+                <div class="animate-slide-up">
+                    <h3 class="text-2xl font-semibold mb-6">Let's Create Something Amazing Together</h3>
+                    <p class="text-lg opacity-90 mb-8">
+                        Ready to transform your project? Reach out and let's discuss how we can bring your vision to life.
+                    </p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-center space-x-4">
+                            <div class="w-12 h-12 bg-white bg-opacity-20 rounded-full flex items-center justify-center">
+                                <i class="fas fa-envelope text-accent"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold">Email</h4>
+                            <p class="opacity-90">hello@saaliscreative.com</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-center space-x-4">
+                            <div class="w-12 h-12 bg-white bg-opacity-20 rounded-full flex items-center justify-center">
+                                <i class="fas fa-phone text-accent"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold">Phone</h4>
+                            <p class="opacity-90">+1 (555) 123-4567</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex space-x-4 mt-8">
+                        <a href="#" class="w-10 h-10 bg-white bg-opacity-20 rounded-full flex items-center justify-center hover:bg-opacity-30 transition-all duration-300">
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+                        <a href="#" class="w-10 h-10 bg-white bg-opacity-20 rounded-full flex items-center justify-center hover:bg-opacity-30 transition-all duration-300">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                        <a href="#" class="w-10 h-10 bg-white bg-opacity-20 rounded-full flex items-center justify-center hover:bg-opacity-30 transition-all duration-300">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="animate-slide-up" style="animation-delay: 0.2s">
+                        <form id="contactForm" class="space-y-6">
+                            <div class="grid md:grid-cols-2 gap-6">
+                                <div>
+                                    <label for="contactName" class="block text-sm font-medium mb-2">Your Name</label>
+                                <input 
+                                    type="text" 
+                                    id="contactName" 
+                                    class="w-full px-4 py-3 bg-white bg-opacity-10 border border-white border-opacity-20 rounded-lg focus:ring-2 focus:ring-accent focus:border-transparent transition-all duration-300"
+                                    placeholder="Enter your name"
+                                    required
+                                >
+                            </div>
+                            <div>
+                                <label for="contactEmail" class="block text-sm font-medium mb-2">Email Address</label>
+                                <input 
+                                    type="email" 
+                                    id="contactEmail" 
+                                    class="w-full px-4 py-3 bg-white bg-opacity-10 border border-white border-opacity-20 rounded-lg focus:ring-2 focus:ring-accent focus:border-transparent transition-all duration-300"
+                                    placeholder="Enter your email"
+                                    required
+                                >
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <label for="contactMessage" class="block text-sm font-medium mb-2">Your Message</label>
+                            <textarea 
+                                id="contactMessage" 
+                                rows="5" 
+                                class="w-full px-4 py-3 bg-white bg-opacity-10 border border-white border-opacity-20 rounded-lg focus:ring-2 focus:ring-accent focus:border-transparent transition-all duration-300"
+                                placeholder="Tell me about your project..."
+                                required
+                            ></textarea>
+                        </div>
+                        
+                        <button type="submit" class="w-full bg-accent text-white py-3 rounded-lg font-semibold hover:bg-accent/90 transition-all duration-300 transform hover:scale-105">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="text-2xl font-bold text-primary mb-4 md:mb-0">Saalis Creative</div>
+                <div class="text-sm opacity-80">
+                    © 2024 Saalis Creative. All rights reserved.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Define data at the beginning
+        const services = [
+            { "id": 1, "name": "Video Editing", "description": "Professional video editing services" },
+            { "id": 2, "name": "Photo Editing", "description": "High-quality photo retouching" },
+            { "id": 3, "name": "Web Development", "description": "Modern responsive web applications" },
+            { "id": 4, "name": "Creative Design", "description": "Visual design and branding" }
+        ];
+        
+        const pricingPlans = [
+            { "id": "basic", "name": "Basic", "price": 299 },
+            { "id": "professional", "name": "Professional", "price": 599 },
+            { "id": "premium", "name": "Premium", "price": 999 }
+        ];
+        
+        // Navigation functions
+        function scrollToSection(sectionId) {
+            document.getElementById(sectionId).scrollIntoView({ 
+                behavior: 'smooth' 
+            });
+        }
+        
+        // Form handling
+        function selectPlan(planId) {
+            const plan = pricingPlans.find(p => p.id === planId);
+            alert("You selected the " + plan.name + " plan for $" + plan.price);
+        }
+        
+        // Initialize event listeners
+        document.addEventListener('DOMContentLoaded', function() {
+            // Project form submission
+            const projectForm = document.getElementById('projectForm');
+            if (projectForm) {
+                projectForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    alert("Thank you! Your project details have been submitted. I'll review them and get back to you within 24 hours.");
+                    projectForm.reset();
+                });
+            }
+            
+            // Contact form submission
+            const contactForm = document.getElementById('contactForm');
+            if (contactForm) {
+                contactForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    alert("Thank you for your message! I'll get back to you soon.");
+                    contactForm.reset();
+                });
+            }
+            
+            // File upload handling
+            const fileUpload = document.getElementById('projectFiles');
+            if (fileUpload) {
+                fileUpload.addEventListener('change', function(e) {
+                    const files = e.target.files;
+                    if (files.length > 0) {
+                        alert(files.length + " file(s) selected for upload.");
+                    }
+                });
+            }
+        });
+        
+        // Intersection Observer for animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+        
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+        
+        // Observe elements for scroll animations
+        document.querySelectorAll('.animate-slide-up').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(20px)';
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
